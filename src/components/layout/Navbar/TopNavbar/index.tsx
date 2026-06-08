@@ -22,25 +22,25 @@ const data: NavMenu = [
     children: [
       {
         id: 11,
-        label: "Men's clothes",
+        label: "Frame Tarpaulin",
         url: "/shop#men-clothes",
         description: "In attractive and spectacular colors and designs",
       },
       {
         id: 12,
-        label: "Women's clothes",
+        label: "Frame 3D",
         url: "/shop#women-clothes",
         description: "Ladies, your style and tastes are important to us",
       },
       {
         id: 13,
-        label: "Kids clothes",
+        label: "Photocanvas",
         url: "/shop#kids-clothes",
         description: "For all ages, with happy and beautiful colors",
       },
       {
         id: 14,
-        label: "Bags and Shoes",
+        label: "Photobook",
         url: "/shop#bag-shoes",
         description: "Suitable for men, women and all tastes and styles",
       },
